@@ -1,0 +1,32 @@
+{
+  "default_0719": {
+    "checkpoints": ["alignment_runs/default_seed_42/fold_*/best.pt"],
+    "fold_table": "alignment_runs/default_seed_42/spatial_folds.csv",
+    "cache_pattern": "alignment_cache/{well_id}.npz"
+  },
+  "pf_0729": {
+    "checkpoints": ["alignment_runs/pf_seed_42/fold_*/best.pt"],
+    "fold_table": "alignment_runs/pf_seed_42/spatial_folds.csv",
+    "cache_pattern": "alignment_cache_winner_seed42/pf/fold_{fold}/{well_id}.npz"
+  },
+  "default_0801": {
+    "checkpoints": ["alignment_runs/default_seed_137/fold_*/best.pt"],
+    "fold_table": "alignment_runs/default_seed_137/spatial_folds.csv",
+    "cache_pattern": "alignment_cache/{well_id}.npz"
+  },
+  "xy_0724": {
+    "checkpoints": ["alignment_runs/xy_seed_42/fold_*/best.pt"],
+    "fold_table": "alignment_runs/xy_seed_42/spatial_folds.csv",
+    "cache_pattern": "alignment_cache_winner_seed42/xy/fold_{fold}/{well_id}.npz"
+  },
+  "xy_0801": {
+    "checkpoints": ["alignment_runs/xy_seed_137/fold_*/best.pt"],
+    "fold_table": "alignment_runs/xy_seed_137/spatial_folds.csv",
+    "cache_pattern": "alignment_cache_winner_seed137/xy/fold_{fold}/{well_id}.npz"
+  },
+  "xy_pf_0803": {
+    "checkpoints": ["alignment_runs/xy_pf_seed_42/fold_*/best.pt"],
+    "fold_table": "alignment_runs/xy_pf_seed_42/spatial_folds.csv",
+    "cache_pattern": "alignment_cache_winner_seed42/xy_pf/fold_{fold}/{well_id}.npz"
+  }
+}
